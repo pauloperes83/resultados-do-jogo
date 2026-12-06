@@ -97,13 +97,13 @@
             "https://aguiaoficialbet.com.br/",
             "https://doguinhodasorte.com.br/",
             "https://bancafeiticeira.com.br/",
-            "https://tikdasorte.net.br/",
             "https://sorteclub.net.br/",
             "https://vaidarboa.com.br/",
             "https://paratodosbrasil.info/registro?indicacao=LD078E2ZRB50",
             "https://magodasorte.info/registro?indicacao=P3PWCDN2GMGF",
             "https://acertosonline.club/",
-            "https://super.acertosonline.club/"
+            "https://super.acertosonline.club/",
+            "https://77xbrasil.app.br/"
         ];
 
         // Gera os ícones HTML extraindo automaticamente a favicon de cada domínio
