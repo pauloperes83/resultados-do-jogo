@@ -103,14 +103,14 @@ def update_sitemap_index(new_daily_file):
     cutoff_date = today - timedelta(days=15)  # Limite de 15 dias
     today_str = today.strftime("%Y-%m-%dT00:00:00-03:00")
     
-    # Lista todos os arquivos new-daily-*.xml
+    # Lista os sitemaps diários e adiciona os sitemaps fixos ao índice.
     sitemap_files = [f for f in os.listdir(SITEMAPS_DIR) if f.startswith("new-daily-") and f.endswith(".xml")]
-    sitemap_files.append("updated-daily.xml")  # Adiciona o fixo
+    sitemap_files.extend(["postagens.xml", "updated-daily.xml"])
     
     root = ET.Element("sitemapindex", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
     
     for sitemap_file in sorted(sitemap_files):
-        if sitemap_file == "updated-daily.xml":
+        if sitemap_file in {"postagens.xml", "updated-daily.xml"}:
             lastmod = today_str
         else:
             date_str = sitemap_file.split("new-daily-")[1].replace(".xml", "")
